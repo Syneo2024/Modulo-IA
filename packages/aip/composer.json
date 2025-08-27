@@ -1,0 +1,19 @@
+{
+    "name": "aip/aip",
+    "description": "Módulo de Auditoría Inteligente de Procesos (AIP).",
+    "type": "laravel-package",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jules",
+            "email": "jules@example.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Aip\\": "src/"
+        }
+    }
+}
